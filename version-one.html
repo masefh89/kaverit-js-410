@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>JS#410</title>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-md bg-dark navbar-dark">
+        <div class="container">
+            <a href="./" class="navbar-brand text-success animated-gradient fw-bold fs-5 p-0">MasefH Coding</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="./index.html" class="nav-link text-light">Etusivu</a>
+                    </li>
+                    <li class="nav-item">  <!-- Fixed missing li tag -->
+                        <a href="version-one.html" class="nav-link text-light">first-version</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="version-two.html" class="nav-link text-light">second-version</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <h1 class="mt-6">Kaverilista versio 1</h1>
+        <hr class="border border-3 border-primary my-4">
+        <p class="fw-bold">ohjelma kysyy kymmenen nimeä ja tulosta ne listaan </p>
+    </div>
+    <div class="container">
+        <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#start" >Aloita</button>
+    </div>
+    <!-- Modal -->
+    <div class="modal" tabindex="-1" id="start">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Anna keverin nimi:</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <input type="text" class="form-control" id="nameinput" placeholder="Entername">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="okbtn">Ok</button>
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Peruuta</button>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <ol id="namelist"></ol>
+    </div>
+
+
+    <a href="./index.html" class="container">Takaisin etusivulle</a>
+
+    
+
+    <footer class="p-1 bg-dark text-center text-white mt-auto">
+        <p class="lead animated-gradient">Copyright &copy; MasefH Coding</p>
+    </footer>
+    <script src="./bootstrap.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
